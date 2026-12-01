@@ -206,6 +206,8 @@ python train_faster_rcnn.py --mode predict --source path/to/img.jpg --conf 0.5
 This project is released under the GNU Affero General Public License v3.0. See `LICENSE`.
 YOLOv8 is AGPL-3.0, so this code is AGPL-3.0 as well.
 
+The images and labels under `archive/` are a third-party weapon dataset. They are not covered by this AGPL license. Copyright remains with their owners.
+
 Master's Thesis Project — Enes Güryeli, 2026.
 
 ---
