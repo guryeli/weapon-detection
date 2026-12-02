@@ -4,3 +4,13 @@ __pycache__/
 .ipynb_checkpoints/
 *.egg-info/
 outputs/faster_rcnn/model_000*.pth
+
+# third-party datasets (download separately, see README "Data")
+archive/
+results/faster_rcnn_predictions/
+results/yolov8_predictions/
+outputs/**/weights/epoch*.pt
+outputs/**/train_batch*.jpg
+outputs/**/val_batch*.jpg
+runs/detect/**/val_batch*.jpg
+yolo11n.pt

@@ -201,12 +201,33 @@ python train_faster_rcnn.py --mode predict --source path/to/img.jpg --conf 0.5
 - **Cascade pipeline**: YOLOv8 pre-filter + Faster R-CNN verification.
 - **Edge deployment**: FPS/accuracy change after ONNX/CoreML/TensorRT export and INT8 quantization.
 
+## Data
+
+The datasets are **not** included in this repository. Download them from the original source and place them as shown:
+
+- Weapon detection dataset (Kaggle, Sanyal): https://www.kaggle.com/datasets/snehilsanyal/weapon-detection-test → `archive/` (YOLO-format `archive/weapon_detection/{train,val}/`)
+- `annotations/` contains the COCO-format label conversion used for Faster R-CNN.
+
+Each dataset remains subject to its own license and terms of use.
+
+**Model weights.** `models/yolov8l_weapon_best.pt` and `models/yolov8n_weapon_best.pt` are regular files. `models/faster_rcnn_r50-fpn_weapon.pth` (≈315 MB) is stored with Git LFS: run `git lfs install && git lfs pull` after cloning (the GitHub "Download ZIP" button contains only the LFS pointer). All weights are also included in the Zenodo archive.
+
+## Citation
+
+If you use this code, please cite the software archive:
+
+> Güryeli, M. E., & Deniz, C. (2026). *Realtime Surveillance: Source code for face, weapon, abandoned object and crowd anomaly detection* (Version 1.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24743273
+
+This code was developed as part of the master's thesis of M. E. Güryeli at Aydın Adnan Menderes University, supervised by Assoc. Prof. Dr. Coşkun Deniz. A `CITATION.cff` file is provided ("Cite this repository" on GitHub).
+
+**Related repositories** — integrated application: [realtime-surveillance](https://github.com/guryeli/realtime-surveillance) · components: [face-detection](https://github.com/guryeli/face-detection), [face-matching](https://github.com/guryeli/face-matching), [weapon-detection](https://github.com/guryeli/weapon-detection), [abandoned-object-detection](https://github.com/guryeli/abandoned-object-detection), [crowd-anomaly-detection](https://github.com/guryeli/crowd-anomaly-detection).
+
 ## 10. License & Contact
 
 This project is released under the GNU Affero General Public License v3.0. See `LICENSE`.
 YOLOv8 is AGPL-3.0, so this code is AGPL-3.0 as well.
 
-The images and labels under `archive/` are a third-party weapon dataset. They are not covered by this AGPL license. Copyright remains with their owners.
+The weapon dataset is not distributed with this repository and is not covered by this license (see **Data**).
 
 Master's Thesis Project — Enes Güryeli, 2026.
 
