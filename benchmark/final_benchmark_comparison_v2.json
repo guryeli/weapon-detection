@@ -35,11 +35,11 @@
   ],
   "raw_benchmarks": [
     {
-      "path": "/Users/enesguryeli/Downloads/Yüksek Lisans Tez/PythonArastirmalar/SilahTespit/benchmark/yolov8_benchmark_v2.json",
+      "path": "benchmark/yolov8_benchmark_v2.json",
       "scale": "0-1"
     },
     {
-      "path": "/Users/enesguryeli/Downloads/Yüksek Lisans Tez/PythonArastirmalar/SilahTespit/benchmark/faster_rcnn_benchmark_v2.json",
+      "path": "benchmark/faster_rcnn_benchmark_v2.json",
       "scale": "0-1"
     }
   ],

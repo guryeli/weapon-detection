@@ -1,7 +1,7 @@
 task: detect
 mode: train
 model: yolov8n.pt
-data: /Users/enesguryeli/Downloads/Yüksek Lisans Tez/PythonArastirmalar/SilahTespiti/dataset_yolo.yaml
+data: dataset_yolo.yaml
 epochs: 100
 time: null
 patience: 20
@@ -12,7 +12,7 @@ save_period: 10
 cache: false
 device: cpu
 workers: 8
-project: /Users/enesguryeli/Downloads/Yüksek Lisans Tez/PythonArastirmalar/SilahTespiti/outputs/yolov8
+project: outputs/yolov8
 name: train_20260114_185444
 exist_ok: true
 pretrained: true
@@ -105,4 +105,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: botsort.yaml
-save_dir: /Users/enesguryeli/Downloads/Yüksek Lisans Tez/PythonArastirmalar/SilahTespiti/outputs/yolov8/train_20260114_185444
+save_dir: outputs/yolov8/train_20260114_185444

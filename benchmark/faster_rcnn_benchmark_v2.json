@@ -7,7 +7,7 @@
     "framework": "Detectron2",
     "framework_version": "unknown",
     "device": "mps",
-    "weights_path": "/Users/enesguryeli/Downloads/Yu\u0308ksek Lisans Tez/PythonArastirmalar/SilahTespit/models/faster_rcnn_r50-fpn_weapon.pth",
+    "weights_path": "models/faster_rcnn_r50-fpn_weapon.pth",
     "parameters": 41401301,
     "input_size": 800
   },

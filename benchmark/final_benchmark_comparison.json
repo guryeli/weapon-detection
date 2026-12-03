@@ -7,7 +7,7 @@
                 "framework": "Ultralytics",
                 "framework_version": "8.4.0",
                 "device": "cpu",
-                "weights_path": "/Users/enesguryeli/Downloads/Yüksek Lisans Tez/PythonArastirmalar/SilahTespit/models/yolov8n_weapon_best.pt",
+                "weights_path": "models/yolov8n_weapon_best.pt",
                 "parameters": 3011043,
                 "input_size": 640
             },
@@ -29,7 +29,7 @@
                 "framework": "Detectron2",
                 "framework_version": "unknown",
                 "device": "cpu",
-                "weights_path": "/Users/enesguryeli/Downloads/Yüksek Lisans Tez/PythonArastirmalar/SilahTespit/models/faster_rcnn_r50-fpn_weapon.pth",
+                "weights_path": "models/faster_rcnn_r50-fpn_weapon.pth",
                 "parameters": 41401301,
                 "input_size": 800
             },
@@ -125,7 +125,7 @@
                 "framework": "Detectron2",
                 "framework_version": "unknown",
                 "device": "cpu",
-                "weights_path": "/Users/enesguryeli/Downloads/Yüksek Lisans Tez/PythonArastirmalar/SilahTespit/models/faster_rcnn_r50-fpn_weapon.pth",
+                "weights_path": "models/faster_rcnn_r50-fpn_weapon.pth",
                 "parameters": 41401301,
                 "input_size": 800
             },
